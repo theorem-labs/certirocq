@@ -1,5 +1,4 @@
 opam-version: "2.0"
-version: "dev+9.0"
 maintainer: "The CertiRocq Team"
 homepage: "https://certirocq.org/"
 dev-repo: "git+https://github.com/CertiRocq/certirocq"
@@ -41,6 +40,3 @@ depends: [
 ]
 
 synopsis: "A Verified Compiler for Gallina, Written in Gallina "
-url {
-  git: "https://github.com/CertiRocq/certirocq.git"
-}
